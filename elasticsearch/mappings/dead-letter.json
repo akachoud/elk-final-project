@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "properties": {
+      "@timestamp": { "type": "date" },
+      "log_type": { "type": "keyword" },
+      "source_file": { "type": "keyword" },
+      "raw_message": { "type": "text" },
+      "error_type": { "type": "keyword" },
+      "tags": { "type": "keyword" }
+    }
+  }
+}

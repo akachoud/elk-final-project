@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "properties": {
+      "@timestamp": { "type": "date" },
+      "rule_name": { "type": "keyword" },
+      "message": { "type": "text" },
+      "country": { "type": "keyword" },
+      "window": { "type": "keyword" },
+      "count": { "type": "integer" }
+    }
+  }
+}

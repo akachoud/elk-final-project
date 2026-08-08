@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "dynamic": false,
+    "properties": {
+      "@timestamp": { "type": "date" },
+      "ts": { "type": "keyword" },
+      "atm_id": { "type": "keyword" },
+      "city": { "type": "keyword" },
+      "op": { "type": "keyword" },
+      "amount": { "type": "float" },
+      "result": { "type": "keyword" },
+      "log_type": { "type": "keyword" },
+      "source_file": { "type": "keyword" }
+    }
+  }
+}
